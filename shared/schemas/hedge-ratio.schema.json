@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://perpguard.dev/schemas/hedge-ratio.schema.json",
+  "title": "HedgeRatioResponse",
+  "type": "object",
+  "required": ["wallet", "ratio", "drift", "next_rebalance_est"],
+  "properties": {
+    "wallet": { "type": "string" },
+    "ratio": { "type": "number" },
+    "drift": { "type": "number" },
+    "next_rebalance_est": { "type": "string" }
+  }
+}

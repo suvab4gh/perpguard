@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://perpguard.dev/schemas/stats.schema.json",
+  "title": "StatsResponse",
+  "type": "object",
+  "required": ["total_tvl", "avg_il_protection", "num_users", "total_il_saved"],
+  "properties": {
+    "total_tvl": { "type": "number" },
+    "avg_il_protection": { "type": "number" },
+    "num_users": { "type": "integer" },
+    "total_il_saved": { "type": "number" }
+  }
+}

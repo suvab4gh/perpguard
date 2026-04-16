@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://perpguard.dev/schemas/position.schema.json",
+  "title": "PositionResponse",
+  "type": "object",
+  "required": ["wallet", "lp_amount", "hedge_size", "delta", "entry_price", "current_price"],
+  "properties": {
+    "wallet": { "type": "string" },
+    "lp_amount": { "type": "number" },
+    "hedge_size": { "type": "number" },
+    "delta": { "type": "number" },
+    "entry_price": { "type": "number" },
+    "current_price": { "type": "number" }
+  }
+}

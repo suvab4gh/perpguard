@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://perpguard.dev/schemas/pnl.schema.json",
+  "title": "PnlResponse",
+  "type": "object",
+  "required": ["wallet", "lp_pnl", "hedge_pnl", "net_pnl", "il_saved", "funding_paid"],
+  "properties": {
+    "wallet": { "type": "string" },
+    "lp_pnl": { "type": "number" },
+    "hedge_pnl": { "type": "number" },
+    "net_pnl": { "type": "number" },
+    "il_saved": { "type": "number" },
+    "funding_paid": { "type": "number" }
+  }
+}
